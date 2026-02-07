@@ -26,3 +26,9 @@ A .NET 10 console application that demonstrates asynchronous order processing
 ## Configuration
 
 The application uses `appsettings.json` for configuration:
+
+
+### Bonus Task completed:
+1. Asynchronous Processing
+4. Unit Tests
+5. Configuration via appsettings.json
